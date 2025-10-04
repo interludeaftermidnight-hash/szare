@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>szare — kolorowe wydanie gazetowe</title>
+  <meta name="description" content="Styl gazetowy z delikatnymi kolorowymi akcentami inspirowany szare-szare." />
+  <style>
+    body {
+      margin: 0;
+      background: #fafafa;
+      color: #111;
+      font-family: 'Georgia', 'Times New Roman', serif;
+      line-height: 1.6;
+    }
+
+    a { color: #0055aa; text-decoration: none; border-bottom: 1px dotted #aaa; }
+    a:hover { color: #cc0000; border-bottom: 1px solid #cc0000; }
+
+    .wrap { width: 960px; margin: 0 auto; background: #fff; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+
+    .topbar {
+      text-align: center;
+      padding: 30px 0 20px;
+      border-bottom: 4px solid #333;
+      background: linear-gradient(90deg, #f7f7f7, #e2f0ff, #f7f7f7);
+    }
+    .topbar h1 {
+      margin: 0;
+      font-size: 52px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #222;
+    }
+    .topbar small {
+      display:block;
+      color:#666;
+      margin-top:5px;
+      font-family: sans-serif;
+    }
+
+    .headline-line {
+      border-top: 3px solid #ff3b3b;
+      border-bottom: 3px solid #0055aa;
+      margin: 20px 0;
+    }
+
+    table.layout { width: 100%; border-collapse: collapse; }
+    td { vertical-align: top; }
+
+    .sidebar {
+      width: 260px;
+      background:#f0f6ff;
+      padding: 25px;
+      border-right: 1px solid #ddd;
+    }
+    .content { padding: 40px; }
+
+    .box { margin-bottom: 36px; }
+    .box h3 {
+      margin-bottom: 10px;
+      font-size: 16px;
+      text-transform: uppercase;
+      font-family: Arial, sans-serif;
+      border-bottom: 2px solid #ff3b3b;
+      padding-bottom:4px;
+      letter-spacing:1px;
+      color:#003366;
+    }
+
+    .post {
+      margin-bottom: 50px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 30px;
+    }
+    .post h2 {
+      font-size: 30px;
+      margin-bottom: 6px;
+      font-weight: bold;
+      font-family: 'Georgia', serif;
+      color: #003366;
+    }
+    .meta {
+      font-size: 13px;
+      color:#777;
+      margin-bottom: 12px;
+      font-family: Arial, sans-serif;
+    }
+    .label {
+      background:#ffefc2;
+      color:#333;
+      padding:2px 6px;
+      font-size:11px;
+      margin-right:4px;
+      border-radius:3px;
+      border:1px solid #e6b800;
+    }
+
+    img {
+      max-width:100%;
+      height:auto;
+      display:block;
+      margin-bottom:10px;
+      border-radius:4px;
+    }
+
+    .pager { text-align:center; margin-top:40px; }
+    .pager button {
+      background:#0055aa;
+      color:#fff;
+      border:none;
+      padding:8px 16px;
+      cursor:pointer;
+      font-family: Arial, sans-serif;
+      border-radius:4px;
+      margin: 0 5px;
+    }
+    .pager button:hover { background:#003f88; }
+
+    .footer {
+      text-align:center;
+      padding: 30px 0;
+      font-size: 13px;
+      color:#333;
+      border-top: 4px solid #333;
+      background:#f2f2f2;
+    }
+
+    .search-input { width: 100%; padding: 6px; border: 1px solid #ccc; }
+    .btn98 {
+      background:#ff3b3b;
+      border:none;
+      padding:6px 12px;
+      color:#fff;
+      cursor:pointer;
+      font-family: Arial, sans-serif;
+      border-radius:3px;
+    }
+    .btn98:hover { background:#cc0000; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <h1>szare</h1>
+      <small>wydanie internetowe • kolorowe akcenty • 2025</small>
+    </div>
+
+    <div class="headline-line"></div>
+
+    <table class="layout">
+      <tr>
+        <td class="sidebar">
+          <div class="box">
+            <h3>Profil</h3>
+            <p><b>Autor:</b> Mich<br/>fotograf • interludeaftermidnight [at] gmail.com</p>
+          </div>
+
+          <div class="box">
+            <h3>Szukaj</h3>
+            <form id="searchForm">
+              <input class="search-input" id="q" placeholder="Szukaj..." />
+              <button class="btn98" type="submit">Szukaj</button>
+            </form>
+            <ul id="searchResults" style="margin-top:8px; list-style:none; padding-left:0"></ul>
+          </div>
+
+          <div class="box">
+            <h3>Archiwum</h3>
+            <ul style="margin:0; padding-left: 18px; list-style:square;">
+              <li>wrzesień 2025 (1)</li>
+              <li>lipiec 2025 (1)</li>
+              <li>marzec 2025 (1)</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h3>Kategorie</h3>
+            <ul style="margin:0; padding-left: 18px; list-style:square;">
+              <li><a href="#label-galerie">Galerie</a></li>
+              <li><a href="#label-olbin1991">Ołbin 1991</a></li>
+              <li><a href="#label-rap">Rap</a></li>
+              <li><a href="#label-rap-nie-raper">Rap nie raper</a></li>
+              <li><a href="#label-zestaw">Zestaw</a></li>
+              <li><a href="#label-fotogram">Fotogram</a></li>
+              <li><a href="#label-paralaksa">Paralaksa</a></li>
+              <li><a href="#label-opole">Opole</a></li>
+            </ul>
+          </div>
+        </td>
+
+        <td class="content">
+          <article class="post">
+            <h2>In de sit</h2>
+            <div class="meta">21.09.2025 • <span class="label">Galerie</span> <span class="label">Ołbin 1991</span></div>
+            <p>
+              <img src="https://placehold.co/800x450/ffefc2/333?text=Zdjęcie+1" alt="placeholder 1" />
+              <img src="https://placehold.co/800x450/e2f0ff/333?text=Zdjęcie+2" alt="placeholder 2" />
+              <img src="https://placehold.co/800x450/ffdede/333?text=Zdjęcie+3" alt="placeholder 3" />
+            </p>
+          </article>
+
+          <article class="post">
+            <h2>Pilot obniżył wolum</h2>
+            <div class="meta">02.07.2025 • <span class="label">Galerie</span> <span class="label">Ołbin 1991</span> <span class="label">Rap nie raper</span></div>
+            <p>
+              <a href="#">link do wideo</a><br/>
+              <img src="https://placehold.co/800x450/e0ffe0/333?text=Wideo" alt="placeholder" />
+            </p>
+          </article>
+
+          <div class="pager">
+            <button>◀ Starsze posty</button>
+            <button>Strona główna</button>
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <div class="footer">
+      © 2025 szare — wydanie kolorowe online
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('searchForm');
+    const results = document.getElementById('searchResults');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const q = document.getElementById('q').value.toLowerCase().trim();
+      results.innerHTML = '';
+      if(!q) return;
+      document.querySelectorAll('.post h2').forEach(h => {
+        if(h.textContent.toLowerCase().includes(q)){
+          const li = document.createElement('li');
+          li.innerHTML = `<a href="#${h.textContent.replace(/\s+/g,'-').toLowerCase()}">${h.textContent}</a>`;
+          results.appendChild(li);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
